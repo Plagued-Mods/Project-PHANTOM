@@ -2,129 +2,63 @@
 
 **Preservation of Hardware, Archives, and Networked Technology - Operational Manufacturing**
 
-A conceptual design document and collaborative pitch for a Fallout 4 mod project exploring pre-War technology preservation, archived knowledge recovery, networked systems, and autonomous manufacturing capabilities designed to enhance survival after catastrophic loss.
+A story-driven Fallout 4 mod in active development. Recover the USMC Ghost Recon legacy, restore a pre-War reconstruction program and discover original PHANTOM equipment.
 
-> ⚠️ **Prototype System** — This is a design concept / pitch document, not a finished mod.
+> **Development status: Build 25 (December 2026).** The consolidated mod is undergoing gameplay testing. A public download has not yet been released.
 
-🔗 [View the live concept page](https://plagued-mods.github.io/Project-PHANTOM/)
+[View the project development page](https://plagued-mods.github.io/Project-PHANTOM/) · [Plagued Mods](https://plagued-mods.com/)
 
-## Core Concept
+## The story: After the Last Reel
 
-A pre-War military research project attempted to preserve critical manufacturing capability after a catastrophic event. Rather than storing finished weapons and equipment, the project focused on preserving the *ability to rebuild* lost technology.
+Before the Great War, the United States Marine Corps developed specialist stealth equipment for its Ghost Recon Unit. Project P.H.A.N.T.O.M. was a subsequent effort to preserve the knowledge, equipment and industrial capability necessary to rebuild manufacturing after catastrophic loss.
 
-> The player does not find a new weapon.
-> The player restores the ability to create one.
+> The player does not find a new weapon. The player restores the ability to create one.
 
-The **Reconstruction Fabricator** is a damaged prototype manufacturing system. It requires recovered components, recovered research data, and recovered schematics before it can produce anything meaningful. The system was abandoned before completion — the player finishes the work.
+The mystery begins with a secured dispatch terminal at Starlight Drive-In. Coded clues, terminal entries and found documents lead through Fort Hagen, the National Guard Training Yard and a hidden preservation annex at Fort Strong. A portable field-index holotape points to secured indoor caches. Players recover the components and archived patterns needed to restore the Reconstruction Fabricator.
 
-The concept also proposes an "item set" style stacked bonus system (e.g. Armor + Weapon = additional perks, using both while sneaking grants further bonuses, etc.), intended to be implemented through scripting and custom hidden perks.
+The physical, animated Fabricator is intended to produce equipment and repeatable preservation supplies. Its control terminal handles diagnostics and authorization, rather than creating items directly. Six repeatable supply patterns are implemented in the current development build; the current balance doubles output for the previous input cost. Operation and balance are still being tested.
 
-## Quest: Project P.H.A.N.T.O.M.
+## Equipment
 
-### Discovery Location
-Possible locations for the quest to begin:
-- Federal research facility
-- Military technology laboratory
-- Former DARPA-style installation
-- Vault-Tec research annex
-- Robotics development center
+### PHANTOM Combat Shotgun
 
-**Recommended theme:** A secure military research facility hidden beneath a civilian research site.
+Original custom game artwork, dark finish and PHANTOM branding. The shotgun is now part of the consolidated project.
 
-### The Player Discovers
-- Damaged fabrication equipment
-- Incomplete research terminals
-- Security logs
-- Destroyed prototype components
+![PHANTOM combat shotgun development artwork](images/shotgun.webp)
 
-### Terminal Archive: Reconstruction Project Archive
+### Ghost Recon Armor and PHANTOM Stealth Suit
 
-- **Entry 001 – Project Overview:** Explains the purpose of Project P.H.A.N.T.O.M. — preserving critical defense manufacturing capability in the event of catastrophic infrastructure failure, since industrial capacity, supply chains, and manufacturing expertise are all vulnerable.
-- **Entry 002 – Development Status:** A table tracking system status (Prototype Fabricator Unit: Operational, Pattern Database: Incomplete, Material Processing System: Damaged, Manufacturing Core: Missing, Security Authorization: Required). Overall project status: **Suspended**.
-- **Entry 003 – Final Log:** The facility's last transmission before evacuation, emphasizing that the Reconstruction Fabricator must not be destroyed so the Commonwealth may one day rebuild.
+Two distinct protective designs with compatible standalone recon helmet, custom finishes, stealth enhancements and workbench customization.
 
-## Recovery Components
+![Ghost Recon field armor and PHANTOM stealth suit development renders](images/armor.webp)
 
-The player must recover missing components required to restore the Reconstruction Fabricator:
+![Matching finishes for Ghost Recon armor and PHANTOM shotgun](images/matched.webp)
 
-| Component | Location | Purpose |
-|---|---|---|
-| Fabrication Core | Industrial or robotics facility | Central processing system that translates recovered schematics into manufacturing instructions |
-| Power Regulation Assembly | Energy facility | Stabilizes the fabrication process |
-| Pattern Storage Module | Military installation | Contains partial manufacturing data |
-| Material Processing Unit | Factory or manufacturing facility | Allows the machine to process modern scavenged materials |
+### Nightjar Power Armor
 
-## Machine Activation Terminal
+A custom six-piece set featuring an angular skull-inspired faceplate, contrasting PHANTOM crest, Graphite and Porcelain finishes, selectable visor/headlamp colors, individual legendary effects and the PHANTOM Stealth modification. Moving while crouched and cloaked has been demonstrated in game. The frame is a secured quest reward. First-person fitting, headlamp balance and jetpack finish remain in development.
 
-Once restored, the Reconstruction Fabricator Control System comes online with a warning that manufacturing patterns are incomplete and additional recovery operations are required. Available functions include:
-- Restore archived schematics
-- Manufacture recovered patterns
-- Process replacement components
+![Nightjar development render with armor finishes and visor colors](images/nightjar.webp)
 
-## Recipe System
+## Current development status
 
-The Reconstruction Fabricator does not use traditional recipes — it restores archived manufacturing patterns. The machine does not cook food or assemble weapons in a conventional sense; it *reconstructs lost production methods*.
+| Area | Status |
+| --- | --- |
+| Consolidated shotgun, armor, stealth suit and helmet | Implemented; gameplay refinement continues |
+| Nightjar power armor and moving stealth | Implemented; moving stealth verified in game |
+| Rewritten quest, Fort Hagen and portable recovery manifest | Implemented; gameplay testing |
+| Fort Strong annex hatch and reserve entrance | Corrected and verified in game |
+| Contraptions-based Fabricator and repeatable supplies | Implemented; activation and production under testing |
+| First-person armor visibility, collar fit and lighting | Refinement ongoing |
 
-### Category 1: Preservation Manufacturing (Common)
-Basic fabricator patterns providing useful settlement production capability:
-- **Preserved Salisbury Steak** — Inputs: Salisbury Steak, Plastic, Fertilizer, Antiseptic, Adhesive
-- **Preserved Sugar Bombs** — Inputs: Sugar Bombs, Plastic, Adhesive, Antiseptic
-- **Preserved Mac & Cheese** — Inputs: BlamCo Mac & Cheese, Plastic, Oil, Adhesive
-- **Stimpak** — Inputs: Blood Pack, Antiseptic, Steel
-- **Refreshing Beverage** — Inputs: Purified Water, Blood Pack, Stimpak, RadAway
-- **Purified Water** — Inputs: Dirty Water, Antiseptic
+**Requirements:** Fallout 4 on PC and Contraptions Workshop. No Sim Settlements 2 or Creation Club dependency.
 
-### Category 2: Military Reconstruction (Restricted)
-Restricted patterns requiring recovered schematics and authorization. These are not standard recipes — they are recovered manufacturing archives.
+## Repository
 
-## Restricted Reconstruction Patterns (Unique Items)
+This repository contains the project’s public development documentation and visual previews, not the playable mod.
 
-These patterns represent incomplete experimental technology. The fabricator requires recovered components before manufacturing authorization is granted, and unique reconstruction patterns are limited — the system restores lost technology, it does not create unlimited copies of experimental equipment.
+- `index.html` — project development page
+- `css/phantom.css` — existing theme
+- `images/` — development artwork
 
-### PHANTOM Shotgun Reconstruction
-An experimental close-quarters weapons platform intended for advanced suppression, hostile environment response, and tactical force multiplication — performance optimized with paired PHANTOM technology.
-
-**Pattern requirements (recover):**
-- Damaged shotgun frame
-- Toxic delivery system
-- Conversion assembly
-- Weapon schematic
-
-**Component Recovery Locations:**
-- **National Guard Armory** — Recovered shotgun frame, modified beyond standard military specifications; not designed for conventional ammunition.
-- **Chem Research Facility** — Toxic delivery system; the weapon was designed around specialized payload delivery (chemical compatibility testing incomplete).
-- **Vault Research Site** — Conversion system; an experimental modification package originally intended to let the weapon function as a specialized battlefield suppression platform.
-
-**Output:** PHANTOM Shotgun
-
-### PHANTOM Recon Armor Reconstruction
-Prototype stealth armor system.
-
-**Pattern requirements (recover):**
-- Armor frame
-- Optical systems
-- Power interface
-- Stealth technology database
-
-The design philosophy: *the objective was not invisibility — the objective was survival.* A soldier who cannot be detected cannot be targeted; a soldier who cannot be targeted cannot be eliminated.
-
-**Output:** PHANTOM Recon Armor (manufacturing pattern incomplete — additional production will require replacement components)
-
-## Final Quest Completion
-
-Upon completion, the terminal reports:
-- STATUS: ONLINE
-- Pattern archive: RECOVERED
-- Recovery protocol: COMPLETE
-- Manufacturing capability restored — no further action required.
-
-## About This Repository
-
-This repo contains the design document/pitch as a static HTML page (styled with Bootstrap 5 and Font Awesome), intended as a concept for collaborative development into a full Fallout 4 mod.
-
-- `index.html` — the full design document/pitch page
-- `css/phantom.css` — custom theme styling for the document
-
-## Contributing
-
-This is an open concept pitch. Ideas, feedback, and collaboration on turning this into a full mod (quest design, scripting, assets) are welcome.
+No release date has been announced.
