@@ -2,9 +2,9 @@
 
 **Preservation of Hardware, Archives, and Networked Technology - Operational Manufacturing**
 
-A story-driven Fallout 4 mod in active development. Recover the USMC Ghost Recon legacy, restore a pre-War reconstruction program and discover original PHANTOM equipment.
+A story-driven Fallout 4 mod, released December 23, 2026. Recover the USMC Ghost Recon legacy, restore a pre-War reconstruction program and discover original PHANTOM equipment.
 
-> **Development status: Build 25 (December 2026).** The consolidated mod is undergoing gameplay testing. A public download has not yet been released.
+> **Released: version 1.0 (December 23, 2026).** The full questline, armor, Nightjar and Fabricator have passed in-game testing. [Download Project P.H.A.N.T.O.M. from Plagued Mods](https://plagued-mods.com/mod/?mod=fallout-4-project-phantom).
 
 [View the project development page](https://plagued-mods.github.io/Project-PHANTOM/) · [Plagued Mods](https://plagued-mods.com/)
 
@@ -16,7 +16,7 @@ Before the Great War, the United States Marine Corps developed specialist stealt
 
 The mystery begins with a secured dispatch terminal at Starlight Drive-In. Coded clues, terminal entries and found documents lead through Fort Hagen, the National Guard Training Yard and a hidden preservation annex at Fort Strong. A portable field-index holotape points to secured indoor caches. Players recover the components and archived patterns needed to restore the Reconstruction Fabricator.
 
-The physical, animated Fabricator is intended to produce equipment and repeatable preservation supplies. Its control terminal handles diagnostics and authorization, rather than creating items directly. Six repeatable supply patterns are implemented in the current development build; the current balance doubles output for the previous input cost. Operation and balance are still being tested.
+The physical, animated Fabricator produces equipment and repeatable preservation supplies. Its control terminal handles diagnostics and authorization, rather than creating items directly. Six repeatable supply patterns produce two items per batch. Products arrive on the animated conveyor; the line prevents a new run until the previous output is collected.
 
 ## Equipment
 
@@ -36,20 +36,20 @@ Two distinct protective designs with compatible standalone recon helmet, custom 
 
 ### Nightjar Power Armor
 
-A custom six-piece set featuring an angular skull-inspired faceplate, contrasting PHANTOM crest, Graphite and Porcelain finishes, selectable visor/headlamp colors, individual legendary effects and the PHANTOM Stealth modification. Moving while crouched and cloaked has been demonstrated in game. The frame is a secured quest reward. First-person fitting, headlamp balance and jetpack finish remain in development.
+A custom six-piece set featuring an angular skull-inspired faceplate, contrasting PHANTOM crest, Graphite and Porcelain finishes, selectable visor/headlamp colors, individual legendary effects and the PHANTOM Stealth modification. Moving while crouched and cloaked has been demonstrated in game. The frame is a secured quest reward. First-person fitting, headlamp balance and jetpack finish have been refined and playtested.
 
 ![Nightjar development render with armor finishes and visor colors](images/nightjar.webp)
 
-## Current development status
+## Release status
 
 | Area | Status |
 | --- | --- |
-| Consolidated shotgun, armor, stealth suit and helmet | Implemented; gameplay refinement continues |
-| Nightjar power armor and moving stealth | Implemented; moving stealth verified in game |
-| Rewritten quest, Fort Hagen and portable recovery manifest | Implemented; gameplay testing |
+| Consolidated shotgun, armor, stealth suit and helmet | Verified in game |
+| Nightjar power armor and moving stealth | Verified in game |
+| Rewritten quest, Fort Hagen and portable recovery manifest | Full questline verified in game |
 | Fort Strong annex hatch and reserve entrance | Corrected and verified in game |
-| Contraptions-based Fabricator and repeatable supplies | Implemented; activation and production under testing |
-| First-person armor visibility, collar fit and lighting | Refinement ongoing |
+| Contraptions-based Fabricator and repeatable supplies | Production and reward fabrication verified in game |
+| First-person armor visibility, collar fit and lighting | Playtested |
 
 **Requirements:** Fallout 4 on PC and Contraptions Workshop.
 
@@ -61,4 +61,4 @@ This repository contains the project’s public development documentation and vi
 - `css/phantom.css` — existing theme
 - `images/` — development artwork
 
-No release date has been announced.
+**Official download:** [Project P.H.A.N.T.O.M. 1.0](https://plagued-mods.com/mod/?mod=fallout-4-project-phantom). This repository remains documentation and artwork only.
