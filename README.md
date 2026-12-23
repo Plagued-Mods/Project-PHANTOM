@@ -51,7 +51,7 @@ A custom six-piece set featuring an angular skull-inspired faceplate, contrastin
 | Contraptions-based Fabricator and repeatable supplies | Implemented; activation and production under testing |
 | First-person armor visibility, collar fit and lighting | Refinement ongoing |
 
-**Requirements:** Fallout 4 on PC and Contraptions Workshop. No Sim Settlements 2 or Creation Club dependency.
+**Requirements:** Fallout 4 on PC and Contraptions Workshop.
 
 ## Repository
 
