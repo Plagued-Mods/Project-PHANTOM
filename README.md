@@ -6,7 +6,7 @@ A story-driven Fallout 4 mod, released December 23, 2026. Recover the USMC Ghost
 
 > **Released: version 1.0 (December 23, 2026).** The full questline, armor, Nightjar and Fabricator have passed in-game testing. [Download Project P.H.A.N.T.O.M. from Plagued Mods](https://plagued-mods.com/mod/?mod=fallout-4-project-phantom).
 
-[View the project development page](https://plagued-mods.github.io/Project-PHANTOM/) · [Plagued Mods](https://plagued-mods.com/)
+[Official mod page and download](https://plagued-mods.com/mod/?mod=fallout-4-project-phantom) · [Plagued Mods](https://plagued-mods.com/)
 
 ## The story: After the Last Reel
 
@@ -57,7 +57,7 @@ A custom six-piece set featuring an angular skull-inspired faceplate, contrastin
 
 This repository contains the project’s public development documentation and visual previews, not the playable mod.
 
-- `index.html` — project development page
+- `index.html` — archived project development page (no longer published via GitHub Pages)
 - `css/phantom.css` — existing theme
 - `images/` — development artwork
 
